@@ -1,1 +1,1 @@
-anti harassment and shit but PLEASE don't bring up darkships/darkshipping around me on ponytown 😢😢 ponyrown + darkships remind me of my groomer somewhat soooo I'd rather not talk about those ok?
+<img width="498" height="337" alt="milhouse-milhouse-van-houten" src="https://github.com/user-attachments/assets/b2da7e76-ab49-4e06-998e-89f2313daea8" />
