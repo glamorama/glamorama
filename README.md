@@ -1,1 +1,1 @@
-<img width="498" height="337" alt="milhouse-milhouse-van-houten" src="https://github.com/user-attachments/assets/b2da7e76-ab49-4e06-998e-89f2313daea8" />
+<img width="540" height="406" alt="Tumblr_l_32652301002855" src="https://github.com/user-attachments/assets/35ffde99-343e-4eba-8cbf-8af513a3a896" />
